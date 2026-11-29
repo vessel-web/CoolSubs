@@ -304,7 +304,7 @@ def fetch_sub(url, retries=1):
                 return [], f"Слишком короткий ответ ({len(text)} байт)", "short"
             for block in re.findall(r"[A-Za-z0-9+/=]{100,}", text):
                 try:
-                    dec = base64.b64decode(block + "=" * (-len(block) % 4)).decode("utf-8", errors="ignore")
+                    dec = base64.b64decode(block + b"=" * (-len(block) % 4)).decode("utf-8", errors="ignore")
                     if any(p in dec for p in protos):
                         return dec.splitlines(), None, None
                 except Exception:
