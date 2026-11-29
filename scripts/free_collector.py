@@ -1,27 +1,8 @@
 #!/usr/bin/env python3
-"""
-Сборщик бесплатных VPN-подписок (чёрные и белые списки).
-
-Вход:
-  free_sources.txt — по одной строке: black|https://... или white|https://...
-                     строки с # игнорируются
-Флаги:
-  --discover   сначала поиск новых источников на GitHub по месяцам
-               (нужен GITHUB_TOKEN для нормального лимита)
-
-Выход:
-  results.txt            — все уникальные конфиги
-  results_black.txt.gz   — чёрный список (для парсера)
-  results_white.txt.gz   — белый список (для парсера)
-  results_stats.json     — сводка
-
-Что делает: скачивает, извлекает ссылки (включая base64), проверяет синтаксис,
-убирает дубликаты, распределяет по категориям. Реальную проверку работоспособности
-делает парсер (sing-box), здесь она была бы слишком тяжёлой для миллионов ссылок.
-"""
 
 import base64
 import gzip
+import ipaddress
 import json
 import os
 import re
@@ -48,7 +29,10 @@ USER_AGENT = "Mozilla/5.0 (compatible; free-collector/1.0)"
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
 
 PROTOS = ("vless://", "vmess://", "trojan://", "ss://", "hysteria2://", "hy2://", "tuic://")
-RE_URI = re.compile(r'(?:vless|vmess|trojan|ss|hysteria2|hy2|tuic)://[^\s"\'<>]+', re.I)
+RE_URI = re.compile(
+    r'(?:vless|vmess|trojan|ss|hysteria2|hy2|tuic)://[^\s"\'<>]+?[^\s"\'<>.,;:)\]}]',
+    re.I,
+)
 
 # поиск на GitHub: месяцы за последние N лет
 DISCOVER_QUERIES = [
@@ -63,6 +47,27 @@ DISCOVER_PAGES = 1          # 1 страница = до 100 репозитори
 DISCOVER_FILES_PER_REPO = 3
 WHITE_KEYWORDS = ("white", "whitelist", "wl", "bwl")
 
+PRIVATE_NETS = [
+    ipaddress.ip_network("10.0.0.0/8"),
+    ipaddress.ip_network("172.16.0.0/12"),
+    ipaddress.ip_network("192.168.0.0/16"),
+    ipaddress.ip_network("127.0.0.0/8"),
+    ipaddress.ip_network("169.254.0.0/16"),
+    ipaddress.ip_network("224.0.0.0/4"),
+    ipaddress.ip_network("::1/128"),
+    ipaddress.ip_network("fc00::/7"),
+    ipaddress.ip_network("fe80::/10"),
+    ipaddress.ip_network("2001:db8::/32"),
+]
+
+
+def is_private_ip(host: str) -> bool:
+    try:
+        ip = ipaddress.ip_address(host)
+        return any(ip in net for net in PRIVATE_NETS)
+    except ValueError:
+        return False  # доменное имя — не IP, пропускаем
+
 
 # ---------- извлечение и проверка ----------
 
@@ -74,31 +79,80 @@ def decode_maybe_b64(text):
         return ""
 
 
+def _strip_trailing(uri: str) -> str:
+    while uri and uri[-1] in ".,;:)\]}":
+        uri = uri[:-1]
+    return uri
+
+
 def extract(text):
-    found = set(m.group(0) for m in RE_URI.finditer(text))
+    found = set()
+    for m in RE_URI.finditer(text):
+        uri = _strip_trailing(m.group(0))
+        if uri:
+            found.add(uri)
     if not found:
         dec = decode_maybe_b64(text)
         if dec and any(p in dec for p in PROTOS):
-            found = set(m.group(0) for m in RE_URI.finditer(dec))
+            for m in RE_URI.finditer(dec):
+                uri = _strip_trailing(m.group(0))
+                if uri:
+                    found.add(uri)
     return found
 
 
-def valid(uri):
+def valid(uri: str) -> bool:
     """Проверка синтаксиса без сетевых запросов."""
     try:
-        if uri.lower().startswith("vmess://"):
-            raw = decode_maybe_b64(uri[8:])
-            v = json.loads(raw)
-            return bool(v.get("add")) and bool(v.get("id")) and str(v.get("port", "")).isdigit()
+        low = uri.lower()
         u = urlsplit(uri)
+
         if not u.hostname or " " in u.netloc:
             return False
-        if u.port is not None and not (1 <= u.port <= 65535):
+
+        # отсекаем локальные/приватные адреса
+        if is_private_ip(u.hostname):
             return False
-        if uri.lower().startswith(("vless://", "trojan://", "hysteria2://", "hy2://", "tuic://")):
-            return bool(u.username)
-        if uri.lower().startswith("ss://"):
+
+        port = u.port
+        if port is not None and not (1 <= port <= 65535):
+            return False
+
+        if low.startswith("vmess://"):
+            raw = decode_maybe_b64(uri[8:])
+            if not raw:
+                return False
+            v = json.loads(raw)
+            if not v.get("add") or not v.get("id"):
+                return False
+            try:
+                p = int(v.get("port", 0))
+            except (TypeError, ValueError):
+                return False
+            if not (1 <= p <= 65535):
+                return False
             return True
+
+        if low.startswith(("vless://", "trojan://", "hysteria2://", "hy2://", "tuic://")):
+            # для этих протоколов обязателен пароль/uuid в username
+            if not u.username:
+                return False
+            return True
+
+        if low.startswith("ss://"):
+            body = uri[5:].split("#", 1)[0]
+            if "?" in body:
+                body = body.split("?", 1)[0]
+            if "@" not in body:
+                # может быть весь в base64
+                try:
+                    dec = decode_maybe_b64(body)
+                    if "@" not in dec:
+                        return False
+                except Exception:
+                    return False
+            return True
+
         return True
     except Exception:
         return False
