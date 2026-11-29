@@ -1,4 +1,24 @@
 #!/usr/bin/env python3
+"""
+Сборщик бесплатных VPN-подписок (чёрные и белые списки).
+
+Вход:
+  free_sources.txt — по одной строке: black|https://... или white|https://...
+                     строки с # игнорируются
+Флаги:
+  --discover   сначала поиск новых источников на GitHub по месяцам
+               (нужен GITHUB_TOKEN для нормального лимита)
+
+Выход:
+  results.txt            — все уникальные конфиги
+  results_black.txt.gz   — чёрный список (для парсера)
+  results_white.txt.gz   — белый список (для парсера)
+  results_stats.json     — сводка
+
+Что делает: скачивает, извлекает ссылки (включая base64), проверяет синтаксис,
+убирает дубликаты, распределяет по категориям. Реальную проверку работоспособности
+делает парсер (sing-box), здесь она была бы слишком тяжёлой для миллионов ссылок.
+"""
 
 import base64
 import gzip
@@ -23,8 +43,8 @@ OUT_STATS = "results_stats.json"
 TIMEOUT = 10
 MAX_BYTES = 20 * 1024 * 1024
 WORKERS = 64
-DISCOVER_MAX_REPOS_TOTAL = 300   # общий лимит новых репозиториев за один запуск
-DISCOVER_WORKERS = 8             # параллельные запросы дерева файлов
+DISCOVER_MAX_REPOS_TOTAL = 300
+DISCOVER_WORKERS = 8
 USER_AGENT = "Mozilla/5.0 (compatible; free-collector/1.0)"
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
 
@@ -34,7 +54,6 @@ RE_URI = re.compile(
     re.I,
 )
 
-# поиск на GitHub: месяцы за последние N лет
 DISCOVER_QUERIES = [
     ("black", "vless free vpn subscription"),
     ("black", "v2ray free configs"),
@@ -43,7 +62,7 @@ DISCOVER_QUERIES = [
     ("white", "whitelist vless subscription"),
 ]
 DISCOVER_MONTHS = 24
-DISCOVER_PAGES = 1          # 1 страница = до 100 репозиториев на запрос
+DISCOVER_PAGES = 1
 DISCOVER_FILES_PER_REPO = 3
 WHITE_KEYWORDS = ("white", "whitelist", "wl", "bwl")
 
@@ -66,10 +85,8 @@ def is_private_ip(host: str) -> bool:
         ip = ipaddress.ip_address(host)
         return any(ip in net for net in PRIVATE_NETS)
     except ValueError:
-        return False  # доменное имя — не IP, пропускаем
+        return False
 
-
-# ---------- извлечение и проверка ----------
 
 def decode_maybe_b64(text):
     try:
@@ -110,7 +127,6 @@ def valid(uri: str) -> bool:
         if not u.hostname or " " in u.netloc:
             return False
 
-        # отсекаем локальные/приватные адреса
         if is_private_ip(u.hostname):
             return False
 
@@ -134,7 +150,6 @@ def valid(uri: str) -> bool:
             return True
 
         if low.startswith(("vless://", "trojan://", "hysteria2://", "hy2://", "tuic://")):
-            # для этих протоколов обязателен пароль/uuid в username
             if not u.username:
                 return False
             return True
@@ -144,7 +159,6 @@ def valid(uri: str) -> bool:
             if "?" in body:
                 body = body.split("?", 1)[0]
             if "@" not in body:
-                # может быть весь в base64
                 try:
                     dec = decode_maybe_b64(body)
                     if "@" not in dec:
@@ -162,8 +176,6 @@ def key_of(uri):
     return uri.split("#", 1)[0].strip()
 
 
-# ---------- загрузка ----------
-
 def fetch(url):
     try:
         r = requests.get(url, timeout=TIMEOUT, headers={"User-Agent": USER_AGENT}, stream=True)
@@ -179,7 +191,6 @@ def fetch(url):
 
 
 def fetch_any(urls):
-    """Пробует адреса по очереди (основной, затем зеркала). Возвращает (текст, ошибка, сработавший адрес)."""
     last = "нет адресов"
     for u in urls:
         text, err = fetch(u)
@@ -203,8 +214,6 @@ def read_sources():
                 items.append((cat, urls))
     return items
 
-
-# ---------- поиск на GitHub ----------
 
 def gh_headers():
     h = {"User-Agent": USER_AGENT, "Accept": "application/vnd.github+json"}
@@ -245,7 +254,6 @@ def month_ranges(months):
 
 
 def discover_old():
-    """Старая версия (не используется)."""
     pause = 1.0 if GITHUB_TOKEN else 7.0
     found = {}
     for cat_hint, q in DISCOVER_QUERIES:
@@ -277,7 +285,6 @@ def discover_old():
 
 
 def known_repos():
-    """Репозитории, уже есть в free_sources.txt (owner/repo)."""
     repos = set()
     if os.path.exists(SOURCES_FILE):
         with open(SOURCES_FILE, encoding="utf-8") as f:
@@ -296,7 +303,6 @@ BLACK_TOKENS = {"black", "blacklist", "bl"}
 
 
 def classify_name(text):
-    """Категория по словам в тексте (целыми словами). None, если однозначно не понятно."""
     words = set(w for w in re.split(r"[^a-z0-9]+", text.lower()) if w)
     white = bool(words & WHITE_TOKENS)
     black = bool(words & BLACK_TOKENS)
@@ -308,7 +314,6 @@ def classify_name(text):
 
 
 def repo_files(repo, cat):
-    """Текстовые файлы одного репозитория (один запрос дерева)."""
     full = repo["full_name"]
     branch = repo.get("default_branch", "main")
     tree = gh_get(f"https://api.github.com/repos/{full}/git/trees/{branch}")
@@ -322,7 +327,6 @@ def repo_files(repo, cat):
 
 
 def discover(queries=None):
-    """Поиск новых репозиториев по месяцам. Каждый репозиторий обрабатывается один раз."""
     search_pause = 2.0 if GITHUB_TOKEN else 7.0
     seen = known_repos()
     found = {}
@@ -378,10 +382,7 @@ def append_sources(found):
     print(f"Новых источников добавлено: {len(fresh)}")
 
 
-# ---------- основной сбор ----------
-
 def ask_queries():
-    """Спрашивает поисковые запросы у пользователя. quit — закончить ввод."""
     print("Введите поисковые запросы для GitHub, по одному в строке.")
     print("quit — закончить ввод.")
     qs = []
@@ -414,7 +415,7 @@ def main():
           f"white {sum(1 for c, _ in sources if c == 'white')})")
 
     t0 = time.time()
-    store = {}   # ключ -> {"raw": str, "cats": set}
+    store = {}
     ok = fail = 0
     per_cat = {"black": 0, "white": 0}
 
