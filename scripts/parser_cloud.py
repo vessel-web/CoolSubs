@@ -1341,8 +1341,8 @@ def run_white():
 
 ADAPTIVE_FIRST = 10000
 ADAPTIVE_STEP = 30000
-ADAPTIVE_TARGET = 0          # 0 = без лимита рабочих, проверить весь пул
-ADAPTIVE_MAX_MIN = int(os.environ.get("MAX_MIN") or 280)   # лимит времени на этап, мин
+ADAPTIVE_TARGET = 0
+ADAPTIVE_MAX_MIN = int(os.environ.get("MAX_MIN") or 280)
 ADAPTIVE_CHECKPOINT = 100
 _PROGRESS = {"stage": "", "base_done": 0, "pool": 0, "base_working": 0, "target": 500}
 
