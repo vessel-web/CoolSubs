@@ -1,7 +1,14 @@
 proxies:
-- name: "cool [white] \U0001F310 |#1|"
+- name: "cool [white] \U0001F1F8\U0001F1E8 |#1|"
+  type: ss
+  server: 45.207.207.25
+  port: 443
+  cipher: aes-256-gcm
+  password: gj1+XKulKV0nmw6IThckOkkJh5DSM7+C
+  udp: true
+- name: "cool [white] \U0001F310 |#2|"
   type: vmess
-  server: 172.64.155.209
+  server: 104.17.77.77
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -14,20 +21,6 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: "cool [white] \U0001F310 |#2|"
-  type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
-  udp: true
-  tls: true
-  network: ws
-  skip-cert-verify: false
-  servername: free.sahanwickramasinghe.com
-  ws-opts:
-    path: /
-    headers:
-      Host: free.sahanwickramasinghe.com
 - name: "cool [white] \U0001F310 |#3|"
   type: vmess
   server: 104.17.77.77
@@ -45,7 +38,7 @@ proxies:
       Host: v2ray1.dozapp.xyz
 - name: "cool [white] \U0001F310 |#4|"
   type: vmess
-  server: chatgpt.com
+  server: 172.67.167.78
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -59,80 +52,6 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
 - name: "cool [white] \U0001F310 |#5|"
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: "cool [white] \U0001F310 |#6|"
-  type: vless
-  server: 104.27.46.35
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  network: ws
-  skip-cert-verify: false
-  servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: "cool [white] \U0001F310 |#7|"
-  type: vmess
-  server: 104.21.91.53
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: "cool [white] \U0001F310 |#8|"
-  type: vmess
-  server: 172.67.161.144
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: "cool [white] \U0001F310 |#9|"
-  type: vmess
-  server: 104.21.91.53
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: "cool [white] \U0001F310 |#10|"
   type: vless
   server: 104.17.70.206
   port: 8443
@@ -146,22 +65,21 @@ proxies:
     path: /
     headers:
       Host: free.sahanwickramasinghe.com
-- name: "cool [white] \U0001F310 |#11|"
-  type: vmess
-  server: 188.114.96.3
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
+- name: "cool [white] \U0001F1ED\U0001F1F0 |#6|"
+  type: vless
+  server: 0e05f970-tki800-traezq-1t5n1.hk2.hyhuawei.com
+  port: 443
+  uuid: ea800f9e-ca6c-11ef-8e74-f23c913c8d2b
   udp: true
   tls: true
-  network: ws
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: "cool [white] \U0001F310 |#12|"
+  network: tcp
+  skip-cert-verify: false
+  reality-opts:
+    public-key: c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo
+    short-id: ''
+  servername: download.windowsupdate.com
+  client-fingerprint: edge
+- name: "cool [white] \U0001F310 |#7|"
   type: vmess
   server: 104.17.77.77
   port: 8443
@@ -176,79 +94,7 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: "cool [white] \U0001F310 |#13|"
-  type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
-  udp: true
-  tls: true
-  network: ws
-  skip-cert-verify: false
-  servername: free.sahanwickramasinghe.com
-  ws-opts:
-    path: /
-    headers:
-      Host: free.sahanwickramasinghe.com
-- name: "cool [white] \U0001F310 |#14|"
-  type: vmess
-  server: 172.67.161.144
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: "cool [white] \U0001F310 |#15|"
-  type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
-  udp: true
-  tls: true
-  network: ws
-  skip-cert-verify: false
-  servername: free.sahanwickramasinghe.com
-  ws-opts:
-    path: /
-    headers:
-      Host: free.sahanwickramasinghe.com
-- name: "cool [white] \U0001F310 |#16|"
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: "cool [white] \U0001F310 |#17|"
-  type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
-  udp: true
-  tls: true
-  network: ws
-  skip-cert-verify: false
-  servername: free.sahanwickramasinghe.com
-  ws-opts:
-    path: /
-    headers:
-      Host: free.sahanwickramasinghe.com
-- name: "cool [white] \U0001F310 |#18|"
+- name: "cool [white] \U0001F310 |#8|"
   type: vmess
   server: 188.114.96.3
   port: 8443
@@ -263,7 +109,7 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: "cool [white] \U0001F310 |#19|"
+- name: "cool [white] \U0001F310 |#9|"
   type: vless
   server: 104.17.70.206
   port: 8443
@@ -277,9 +123,135 @@ proxies:
     path: /
     headers:
       Host: free.sahanwickramasinghe.com
-- name: "cool [white] \U0001F310 |#20|"
+- name: "cool [white] \U0001F310 |#10|"
   type: vmess
   server: 104.17.77.77
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: none
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#11|"
+  type: vmess
+  server: 172.67.161.144
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#12|"
+  type: vmess
+  server: 172.67.161.144
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F1F5\U0001F1ED |#13|"
+  type: ss
+  server: 149.104.109.252
+  port: 8882
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  udp: true
+- name: "cool [white] \U0001F1F8\U0001F1EC |#14|"
+  type: vmess
+  server: 195.133.135.238
+  port: 10086
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  network: tcp
+- name: "cool [white] \U0001F310 |#15|"
+  type: vless
+  server: 104.17.210.74
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F1ED\U0001F1F0 |#16|"
+  type: vless
+  server: 0e05f970-tki800-traezq-1t5n1.hk2.hyhuawei.com
+  port: 443
+  uuid: ea800f9e-ca6c-11ef-8e74-f23c913c8d2b
+  udp: true
+  tls: true
+  network: tcp
+  skip-cert-verify: false
+  reality-opts:
+    public-key: c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo
+    short-id: ''
+  servername: download.windowsupdate.com
+  client-fingerprint: safari
+- name: "cool [white] \U0001F1ED\U0001F1F0 |#17|"
+  type: vless
+  server: 0e05f970-tki800-traezq-1t5n1.hk2.hyhuawei.com
+  port: 443
+  uuid: ea800f9e-ca6c-11ef-8e74-f23c913c8d2b
+  udp: true
+  tls: true
+  network: tcp
+  skip-cert-verify: false
+  reality-opts:
+    public-key: c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo
+    short-id: ''
+  servername: download.windowsupdate.com
+  client-fingerprint: firefox
+- name: "cool [white] \U0001F310 |#18|"
+  type: vmess
+  server: 104.21.91.53
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F1F2\U0001F1FE |#19|"
+  type: ss
+  server: 130.94.69.15
+  port: 7001
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+  udp: true
+- name: "cool [white] \U0001F1FA\U0001F1F8 |#20|"
+  type: vmess
+  server: 172.66.0.1
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -323,7 +295,7 @@ proxies:
       Host: v2ray1.dozapp.xyz
 - name: "cool [white] \U0001F310 |#23|"
   type: vmess
-  server: 104.17.77.77
+  server: 188.114.96.3
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -352,7 +324,264 @@ proxies:
       Host: free.sahanwickramasinghe.com
 - name: "cool [white] \U0001F310 |#25|"
   type: vmess
+  server: 172.67.167.78
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#26|"
+  type: vmess
+  server: 104.17.77.77
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#27|"
+  type: vmess
+  server: 104.21.91.53
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#28|"
+  type: vmess
+  server: 172.64.155.209
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#29|"
+  type: vmess
+  server: chatgpt.com
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#30|"
+  type: vless
+  server: 104.17.70.206
+  port: 8443
+  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: free.sahanwickramasinghe.com
+  ws-opts:
+    path: /
+    headers:
+      Host: free.sahanwickramasinghe.com
+- name: "cool [white] \U0001F310 |#31|"
+  type: vmess
+  server: 172.64.80.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#32|"
+  type: vmess
+  server: 104.17.77.77
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#33|"
+  type: vmess
+  server: 188.114.96.3
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#34|"
+  type: vless
+  server: 104.17.70.206
+  port: 8443
+  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: free.sahanwickramasinghe.com
+  ws-opts:
+    path: /
+    headers:
+      Host: free.sahanwickramasinghe.com
+- name: "cool [white] \U0001F310 |#35|"
+  type: vmess
+  server: 172.64.80.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#36|"
+  type: vmess
+  server: 104.17.77.77
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F1ED\U0001F1F0 |#37|"
+  type: vless
+  server: 0e05f970-tki800-traezq-1t5n1.hk2.hyhuawei.com
+  port: 443
+  uuid: ea800f9e-ca6c-11ef-8e74-f23c913c8d2b
+  udp: true
+  tls: true
+  network: tcp
+  skip-cert-verify: false
+  reality-opts:
+    public-key: c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo
+    short-id: ''
+  servername: download.windowsupdate.com
+  client-fingerprint: random
+- name: "cool [white] \U0001F310 |#38|"
+  type: vmess
+  server: 104.17.77.77
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#39|"
+  type: vless
+  server: 104.17.50.53
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F1ED\U0001F1F0 |#40|"
+  type: hysteria2
+  server: cb5bf3d8-tmeqo0-0-1jcwu.nw4.hyhuawei.com
+  port: 443
+  password: f93486ce-cc84-11ed-9e98-f23c913c8d2b
+  sni: cb5bf3d8-tmeqo0-0-1jcwu.nw4.hyhuawei.com
+  skip-cert-verify: false
+- name: "cool [white] \U0001F310 |#41|"
+  type: vless
+  server: 104.19.48.107
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#42|"
+  type: vmess
   server: 104.21.57.84
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#43|"
+  type: vmess
+  server: 172.64.80.1
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -371,123 +600,231 @@ proxy-groups:
   proxies:
   - Авто
   - Авто (без RU)
-  - "cool [white] \U0001F310 |#1|"
+  - "cool [white] \U0001F1F8\U0001F1E8 |#1|"
   - "cool [white] \U0001F310 |#2|"
   - "cool [white] \U0001F310 |#3|"
   - "cool [white] \U0001F310 |#4|"
   - "cool [white] \U0001F310 |#5|"
-  - "cool [white] \U0001F310 |#6|"
+  - "cool [white] \U0001F1ED\U0001F1F0 |#6|"
   - "cool [white] \U0001F310 |#7|"
   - "cool [white] \U0001F310 |#8|"
   - "cool [white] \U0001F310 |#9|"
   - "cool [white] \U0001F310 |#10|"
   - "cool [white] \U0001F310 |#11|"
   - "cool [white] \U0001F310 |#12|"
-  - "cool [white] \U0001F310 |#13|"
-  - "cool [white] \U0001F310 |#14|"
+  - "cool [white] \U0001F1F5\U0001F1ED |#13|"
+  - "cool [white] \U0001F1F8\U0001F1EC |#14|"
   - "cool [white] \U0001F310 |#15|"
-  - "cool [white] \U0001F310 |#16|"
-  - "cool [white] \U0001F310 |#17|"
+  - "cool [white] \U0001F1ED\U0001F1F0 |#16|"
+  - "cool [white] \U0001F1ED\U0001F1F0 |#17|"
   - "cool [white] \U0001F310 |#18|"
-  - "cool [white] \U0001F310 |#19|"
-  - "cool [white] \U0001F310 |#20|"
+  - "cool [white] \U0001F1F2\U0001F1FE |#19|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#20|"
   - "cool [white] \U0001F310 |#21|"
   - "cool [white] \U0001F310 |#22|"
   - "cool [white] \U0001F310 |#23|"
   - "cool [white] \U0001F310 |#24|"
   - "cool [white] \U0001F310 |#25|"
+  - "cool [white] \U0001F310 |#26|"
+  - "cool [white] \U0001F310 |#27|"
+  - "cool [white] \U0001F310 |#28|"
+  - "cool [white] \U0001F310 |#29|"
+  - "cool [white] \U0001F310 |#30|"
+  - "cool [white] \U0001F310 |#31|"
+  - "cool [white] \U0001F310 |#32|"
+  - "cool [white] \U0001F310 |#33|"
+  - "cool [white] \U0001F310 |#34|"
+  - "cool [white] \U0001F310 |#35|"
+  - "cool [white] \U0001F310 |#36|"
+  - "cool [white] \U0001F1ED\U0001F1F0 |#37|"
+  - "cool [white] \U0001F310 |#38|"
+  - "cool [white] \U0001F310 |#39|"
+  - "cool [white] \U0001F1ED\U0001F1F0 |#40|"
+  - "cool [white] \U0001F310 |#41|"
+  - "cool [white] \U0001F310 |#42|"
+  - "cool [white] \U0001F310 |#43|"
 - name: Авто
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - "cool [white] \U0001F310 |#1|"
+  - "cool [white] \U0001F1F8\U0001F1E8 |#1|"
   - "cool [white] \U0001F310 |#2|"
   - "cool [white] \U0001F310 |#3|"
   - "cool [white] \U0001F310 |#4|"
   - "cool [white] \U0001F310 |#5|"
-  - "cool [white] \U0001F310 |#6|"
+  - "cool [white] \U0001F1ED\U0001F1F0 |#6|"
   - "cool [white] \U0001F310 |#7|"
   - "cool [white] \U0001F310 |#8|"
   - "cool [white] \U0001F310 |#9|"
   - "cool [white] \U0001F310 |#10|"
   - "cool [white] \U0001F310 |#11|"
   - "cool [white] \U0001F310 |#12|"
-  - "cool [white] \U0001F310 |#13|"
-  - "cool [white] \U0001F310 |#14|"
+  - "cool [white] \U0001F1F5\U0001F1ED |#13|"
+  - "cool [white] \U0001F1F8\U0001F1EC |#14|"
   - "cool [white] \U0001F310 |#15|"
-  - "cool [white] \U0001F310 |#16|"
-  - "cool [white] \U0001F310 |#17|"
+  - "cool [white] \U0001F1ED\U0001F1F0 |#16|"
+  - "cool [white] \U0001F1ED\U0001F1F0 |#17|"
   - "cool [white] \U0001F310 |#18|"
-  - "cool [white] \U0001F310 |#19|"
-  - "cool [white] \U0001F310 |#20|"
+  - "cool [white] \U0001F1F2\U0001F1FE |#19|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#20|"
   - "cool [white] \U0001F310 |#21|"
   - "cool [white] \U0001F310 |#22|"
   - "cool [white] \U0001F310 |#23|"
   - "cool [white] \U0001F310 |#24|"
   - "cool [white] \U0001F310 |#25|"
+  - "cool [white] \U0001F310 |#26|"
+  - "cool [white] \U0001F310 |#27|"
+  - "cool [white] \U0001F310 |#28|"
+  - "cool [white] \U0001F310 |#29|"
+  - "cool [white] \U0001F310 |#30|"
+  - "cool [white] \U0001F310 |#31|"
+  - "cool [white] \U0001F310 |#32|"
+  - "cool [white] \U0001F310 |#33|"
+  - "cool [white] \U0001F310 |#34|"
+  - "cool [white] \U0001F310 |#35|"
+  - "cool [white] \U0001F310 |#36|"
+  - "cool [white] \U0001F1ED\U0001F1F0 |#37|"
+  - "cool [white] \U0001F310 |#38|"
+  - "cool [white] \U0001F310 |#39|"
+  - "cool [white] \U0001F1ED\U0001F1F0 |#40|"
+  - "cool [white] \U0001F310 |#41|"
+  - "cool [white] \U0001F310 |#42|"
+  - "cool [white] \U0001F310 |#43|"
 - name: Авто (без RU)
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - "cool [white] \U0001F310 |#1|"
+  - "cool [white] \U0001F1F8\U0001F1E8 |#1|"
   - "cool [white] \U0001F310 |#2|"
   - "cool [white] \U0001F310 |#3|"
   - "cool [white] \U0001F310 |#4|"
   - "cool [white] \U0001F310 |#5|"
-  - "cool [white] \U0001F310 |#6|"
+  - "cool [white] \U0001F1ED\U0001F1F0 |#6|"
   - "cool [white] \U0001F310 |#7|"
   - "cool [white] \U0001F310 |#8|"
   - "cool [white] \U0001F310 |#9|"
   - "cool [white] \U0001F310 |#10|"
   - "cool [white] \U0001F310 |#11|"
   - "cool [white] \U0001F310 |#12|"
-  - "cool [white] \U0001F310 |#13|"
-  - "cool [white] \U0001F310 |#14|"
+  - "cool [white] \U0001F1F5\U0001F1ED |#13|"
+  - "cool [white] \U0001F1F8\U0001F1EC |#14|"
   - "cool [white] \U0001F310 |#15|"
-  - "cool [white] \U0001F310 |#16|"
-  - "cool [white] \U0001F310 |#17|"
+  - "cool [white] \U0001F1ED\U0001F1F0 |#16|"
+  - "cool [white] \U0001F1ED\U0001F1F0 |#17|"
   - "cool [white] \U0001F310 |#18|"
-  - "cool [white] \U0001F310 |#19|"
-  - "cool [white] \U0001F310 |#20|"
+  - "cool [white] \U0001F1F2\U0001F1FE |#19|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#20|"
   - "cool [white] \U0001F310 |#21|"
   - "cool [white] \U0001F310 |#22|"
   - "cool [white] \U0001F310 |#23|"
   - "cool [white] \U0001F310 |#24|"
   - "cool [white] \U0001F310 |#25|"
+  - "cool [white] \U0001F310 |#26|"
+  - "cool [white] \U0001F310 |#27|"
+  - "cool [white] \U0001F310 |#28|"
+  - "cool [white] \U0001F310 |#29|"
+  - "cool [white] \U0001F310 |#30|"
+  - "cool [white] \U0001F310 |#31|"
+  - "cool [white] \U0001F310 |#32|"
+  - "cool [white] \U0001F310 |#33|"
+  - "cool [white] \U0001F310 |#34|"
+  - "cool [white] \U0001F310 |#35|"
+  - "cool [white] \U0001F310 |#36|"
+  - "cool [white] \U0001F1ED\U0001F1F0 |#37|"
+  - "cool [white] \U0001F310 |#38|"
+  - "cool [white] \U0001F310 |#39|"
+  - "cool [white] \U0001F1ED\U0001F1F0 |#40|"
+  - "cool [white] \U0001F310 |#41|"
+  - "cool [white] \U0001F310 |#42|"
+  - "cool [white] \U0001F310 |#43|"
+- name: "\U0001F1ED\U0001F1F0 Hong Kong"
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - "cool [white] \U0001F1ED\U0001F1F0 |#6|"
+  - "cool [white] \U0001F1ED\U0001F1F0 |#16|"
+  - "cool [white] \U0001F1ED\U0001F1F0 |#17|"
+  - "cool [white] \U0001F1ED\U0001F1F0 |#37|"
+  - "cool [white] \U0001F1ED\U0001F1F0 |#40|"
+- name: "\U0001F1F2\U0001F1FE Malaysia"
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - "cool [white] \U0001F1F2\U0001F1FE |#19|"
+- name: "\U0001F1F5\U0001F1ED Philippines"
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - "cool [white] \U0001F1F5\U0001F1ED |#13|"
+- name: "\U0001F1F8\U0001F1E8 Seychelles"
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - "cool [white] \U0001F1F8\U0001F1E8 |#1|"
+- name: "\U0001F1F8\U0001F1EC Singapore"
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - "cool [white] \U0001F1F8\U0001F1EC |#14|"
+- name: "\U0001F1FA\U0001F1F8 USA"
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - "cool [white] \U0001F1FA\U0001F1F8 |#20|"
 - name: "\U0001F310 Unknown"
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - "cool [white] \U0001F310 |#1|"
   - "cool [white] \U0001F310 |#2|"
   - "cool [white] \U0001F310 |#3|"
   - "cool [white] \U0001F310 |#4|"
   - "cool [white] \U0001F310 |#5|"
-  - "cool [white] \U0001F310 |#6|"
   - "cool [white] \U0001F310 |#7|"
   - "cool [white] \U0001F310 |#8|"
   - "cool [white] \U0001F310 |#9|"
   - "cool [white] \U0001F310 |#10|"
   - "cool [white] \U0001F310 |#11|"
   - "cool [white] \U0001F310 |#12|"
-  - "cool [white] \U0001F310 |#13|"
-  - "cool [white] \U0001F310 |#14|"
   - "cool [white] \U0001F310 |#15|"
-  - "cool [white] \U0001F310 |#16|"
-  - "cool [white] \U0001F310 |#17|"
   - "cool [white] \U0001F310 |#18|"
-  - "cool [white] \U0001F310 |#19|"
-  - "cool [white] \U0001F310 |#20|"
   - "cool [white] \U0001F310 |#21|"
   - "cool [white] \U0001F310 |#22|"
   - "cool [white] \U0001F310 |#23|"
   - "cool [white] \U0001F310 |#24|"
   - "cool [white] \U0001F310 |#25|"
+  - "cool [white] \U0001F310 |#26|"
+  - "cool [white] \U0001F310 |#27|"
+  - "cool [white] \U0001F310 |#28|"
+  - "cool [white] \U0001F310 |#29|"
+  - "cool [white] \U0001F310 |#30|"
+  - "cool [white] \U0001F310 |#31|"
+  - "cool [white] \U0001F310 |#32|"
+  - "cool [white] \U0001F310 |#33|"
+  - "cool [white] \U0001F310 |#34|"
+  - "cool [white] \U0001F310 |#35|"
+  - "cool [white] \U0001F310 |#36|"
+  - "cool [white] \U0001F310 |#38|"
+  - "cool [white] \U0001F310 |#39|"
+  - "cool [white] \U0001F310 |#41|"
+  - "cool [white] \U0001F310 |#42|"
+  - "cool [white] \U0001F310 |#43|"
 rules:
 - MATCH,Обычный
