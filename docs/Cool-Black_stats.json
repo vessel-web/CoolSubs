@@ -1,47 +1,47 @@
 {
-  "total": 1068,
+  "total": 1221,
   "countries": 35,
   "top": [
     {
       "country": "USA",
-      "count": 373
+      "count": 428
     },
     {
       "country": "Germany",
-      "count": 109
+      "count": 116
     },
     {
       "country": "United Kingdom",
-      "count": 87
-    },
-    {
-      "country": "Canada",
-      "count": 70
-    },
-    {
-      "country": "Russia",
-      "count": 66
-    },
-    {
-      "country": "France",
-      "count": 62
-    },
-    {
-      "country": "Netherlands",
-      "count": 59
-    },
-    {
-      "country": "Singapore",
-      "count": 49
+      "count": 99
     },
     {
       "country": "Unknown",
-      "count": 41
+      "count": 83
+    },
+    {
+      "country": "Canada",
+      "count": 74
+    },
+    {
+      "country": "France",
+      "count": 65
+    },
+    {
+      "country": "Russia",
+      "count": 61
+    },
+    {
+      "country": "Netherlands",
+      "count": 54
+    },
+    {
+      "country": "Singapore",
+      "count": 48
     },
     {
       "country": "Italy",
-      "count": 32
+      "count": 31
     }
   ],
-  "updated": 1796407708
+  "updated": 1796421498
 }
