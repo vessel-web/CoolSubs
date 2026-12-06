@@ -1,15 +1,23 @@
 {
-  "total": 71,
-  "countries": 2,
+  "total": 40,
+  "countries": 4,
   "top": [
     {
       "country": "Unknown",
-      "count": 61
+      "count": 28
     },
     {
       "country": "USA",
-      "count": 10
+      "count": 7
+    },
+    {
+      "country": "Kazakhstan",
+      "count": 4
+    },
+    {
+      "country": "Singapore",
+      "count": 1
     }
   ],
-  "updated": 1796594180
+  "updated": 1796596777
 }
