@@ -30,11 +30,11 @@ proxies:
       Host: v2ray1.dozapp.xyz
 - name: "cool [white] \U0001F310 |#3|"
   type: vmess
-  server: 104.17.77.77
+  server: 172.64.80.1
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
-  cipher: none
+  cipher: auto
   udp: true
   tls: true
   network: ws
@@ -45,7 +45,7 @@ proxies:
       Host: v2ray1.dozapp.xyz
 - name: "cool [white] \U0001F310 |#4|"
   type: vless
-  server: 188.114.97.6
+  server: 104.16.111.102
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -59,7 +59,7 @@ proxies:
       Host: jp3.yohototo.top
 - name: "cool [white] \U0001F310 |#5|"
   type: vless
-  server: 188.114.97.6
+  server: 104.18.42.98
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -71,33 +71,38 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: "cool [white] \U0001F1F8\U0001F1EC |#6|"
+- name: "cool [white] \U0001F310 |#6|"
+  type: vless
+  server: 104.17.50.53
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#7|"
   type: vmess
-  server: 195.133.135.238
-  port: 10086
-  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  server: 188.114.96.3
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
-  network: tcp
-- name: "cool [white] \U0001F310 |#7|"
-  type: vless
-  server: 104.27.46.35
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
   tls: true
   network: ws
-  skip-cert-verify: false
-  servername: jp3.yohototo.top
+  servername: v2ray1.dozapp.xyz
   ws-opts:
-    path: /tyxyws
+    path: /lMnsZUN4/
     headers:
-      Host: jp3.yohototo.top
+      Host: v2ray1.dozapp.xyz
 - name: "cool [white] \U0001F310 |#8|"
   type: vless
-  server: 104.17.50.227
+  server: 104.19.12.94
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -111,7 +116,7 @@ proxies:
       Host: jp3.yohototo.top
 - name: "cool [white] \U0001F310 |#9|"
   type: vless
-  server: 104.18.42.98
+  server: 104.21.70.21
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -123,22 +128,66 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: "cool [white] \U0001F1FA\U0001F1F8 |#10|"
+- name: "cool [white] \U0001F310 |#10|"
   type: vmess
-  server: 141.193.213.21
+  server: 172.64.155.209
   port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   network: ws
-  servername: matrix.phonicsindia.mobi
+  servername: v2ray1.dozapp.xyz
   ws-opts:
-    path: /
+    path: /lMnsZUN4/
     headers:
-      Host: matrix.phonicsindia.mobi
-- name: "cool [white] \U0001F1FA\U0001F1F8 |#11|"
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#11|"
+  type: vless
+  server: 104.24.31.89
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#12|"
+  type: vmess
+  server: chatgpt.com
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#13|"
+  type: vmess
+  server: 172.64.80.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F1FA\U0001F1F8 |#14|"
   type: vmess
   server: news.zoom.us
   port: 8443
@@ -153,51 +202,9 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: "cool [white] \U0001F310 |#12|"
-  type: vless
-  server: 104.21.0.87
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  network: ws
-  skip-cert-verify: false
-  servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: "cool [white] \U0001F310 |#13|"
-  type: vless
-  server: 104.17.50.227
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  network: ws
-  skip-cert-verify: false
-  servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: "cool [white] \U0001F310 |#14|"
-  type: vless
-  server: 104.19.48.107
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  network: ws
-  skip-cert-verify: false
-  servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
 - name: "cool [white] \U0001F310 |#15|"
   type: vmess
-  server: 104.21.91.53
+  server: 104.17.77.77
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -212,7 +219,7 @@ proxies:
       Host: v2ray1.dozapp.xyz
 - name: "cool [white] \U0001F310 |#16|"
   type: vless
-  server: 104.16.0.1
+  server: 104.27.46.35
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -226,7 +233,7 @@ proxies:
       Host: jp3.yohototo.top
 - name: "cool [white] \U0001F310 |#17|"
   type: vless
-  server: 104.19.48.107
+  server: 104.21.0.87
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -238,20 +245,21 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: "cool [white] \U0001F1FA\U0001F1F8 |#18|"
-  type: vless
-  server: www.zoom.us
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+- name: "cool [white] \U0001F310 |#18|"
+  type: vmess
+  server: 104.17.77.77
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   network: ws
-  skip-cert-verify: false
-  servername: matrix.phonicsindia.mobi
+  servername: v2ray1.dozapp.xyz
   ws-opts:
-    path: /
+    path: /lMnsZUN4/
     headers:
-      Host: matrix.phonicsindia.mobi
+      Host: v2ray1.dozapp.xyz
 - name: "cool [white] \U0001F310 |#19|"
   type: vless
   server: 104.16.111.102
@@ -268,30 +276,6 @@ proxies:
       Host: jp3.yohototo.top
 - name: "cool [white] \U0001F1FA\U0001F1F8 |#20|"
   type: vless
-  server: www.zoom.us
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  udp: true
-  tls: true
-  network: ws
-  skip-cert-verify: false
-  servername: matrix.phonicsindia.mobi
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: "cool [white] \U0001F1F8\U0001F1EC |#21|"
-  type: vmess
-  server: 195.133.135.238
-  port: 10086
-  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: tcp
-- name: "cool [white] \U0001F1FA\U0001F1F8 |#22|"
-  type: vless
   server: 23.144.68.90
   port: 8443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
@@ -304,22 +288,7 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: "cool [white] \U0001F310 |#23|"
-  type: vmess
-  server: chatgpt.com
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: "cool [white] \U0001F1FA\U0001F1F8 |#24|"
+- name: "cool [white] \U0001F1FA\U0001F1F8 |#21|"
   type: vless
   server: www.zoom.us
   port: 443
@@ -333,6 +302,533 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
+- name: "cool [white] \U0001F1FA\U0001F1F8 |#22|"
+  type: vmess
+  server: 172.66.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F1FA\U0001F1F8 |#23|"
+  type: vmess
+  server: 141.193.213.21
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: matrix.phonicsindia.mobi
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: "cool [white] \U0001F310 |#24|"
+  type: vmess
+  server: 172.67.167.78
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#25|"
+  type: vmess
+  server: 104.17.77.77
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#26|"
+  type: vless
+  server: 104.16.111.102
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#27|"
+  type: vless
+  server: 104.18.42.98
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#28|"
+  type: vless
+  server: 104.17.50.227
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#29|"
+  type: vless
+  server: 104.27.46.35
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F1FA\U0001F1F8 |#30|"
+  type: vless
+  server: www.zoom.us
+  port: 443
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: matrix.phonicsindia.mobi
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: "cool [white] \U0001F1F8\U0001F1EC |#31|"
+  type: vmess
+  server: 195.133.135.238
+  port: 10086
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  network: tcp
+- name: "cool [white] \U0001F310 |#32|"
+  type: vless
+  server: 188.114.97.6
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#33|"
+  type: vmess
+  server: 104.17.77.77
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: none
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#34|"
+  type: vmess
+  server: 172.64.80.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#35|"
+  type: vless
+  server: 104.27.46.35
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#36|"
+  type: vless
+  server: 104.24.31.89
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#37|"
+  type: vless
+  server: 104.21.70.21
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#38|"
+  type: vless
+  server: 188.114.97.6
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#39|"
+  type: vless
+  server: 104.19.48.107
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#40|"
+  type: vmess
+  server: 188.114.96.3
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#41|"
+  type: vless
+  server: 104.24.31.89
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#42|"
+  type: vless
+  server: 104.19.48.107
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#43|"
+  type: vless
+  server: 104.17.50.227
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F1FA\U0001F1F8 |#44|"
+  type: vless
+  server: www.zoom.us
+  port: 443
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: matrix.phonicsindia.mobi
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: "cool [white] \U0001F310 |#45|"
+  type: vless
+  server: 104.17.50.53
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#46|"
+  type: vmess
+  server: 104.21.91.53
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#47|"
+  type: vmess
+  server: 104.21.57.84
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#48|"
+  type: vless
+  server: 104.18.153.10
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#49|"
+  type: vmess
+  server: 172.67.161.144
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#50|"
+  type: vless
+  server: 104.16.0.1
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#51|"
+  type: vmess
+  server: 172.67.161.144
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#52|"
+  type: vmess
+  server: 104.17.77.77
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: none
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#53|"
+  type: vless
+  server: 104.17.50.227
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#54|"
+  type: vless
+  server: 104.16.10.56
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#55|"
+  type: vless
+  server: 104.17.50.53
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#56|"
+  type: vmess
+  server: 104.21.57.84
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: "cool [white] \U0001F310 |#57|"
+  type: vless
+  server: 188.114.97.6
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: "cool [white] \U0001F310 |#58|"
+  type: vless
+  server: 104.19.12.94
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  network: ws
+  skip-cert-verify: false
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 proxy-groups:
 - name: Обычный
   type: select
@@ -344,25 +840,59 @@ proxy-groups:
   - "cool [white] \U0001F310 |#3|"
   - "cool [white] \U0001F310 |#4|"
   - "cool [white] \U0001F310 |#5|"
-  - "cool [white] \U0001F1F8\U0001F1EC |#6|"
+  - "cool [white] \U0001F310 |#6|"
   - "cool [white] \U0001F310 |#7|"
   - "cool [white] \U0001F310 |#8|"
   - "cool [white] \U0001F310 |#9|"
-  - "cool [white] \U0001F1FA\U0001F1F8 |#10|"
-  - "cool [white] \U0001F1FA\U0001F1F8 |#11|"
+  - "cool [white] \U0001F310 |#10|"
+  - "cool [white] \U0001F310 |#11|"
   - "cool [white] \U0001F310 |#12|"
   - "cool [white] \U0001F310 |#13|"
-  - "cool [white] \U0001F310 |#14|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#14|"
   - "cool [white] \U0001F310 |#15|"
   - "cool [white] \U0001F310 |#16|"
   - "cool [white] \U0001F310 |#17|"
-  - "cool [white] \U0001F1FA\U0001F1F8 |#18|"
+  - "cool [white] \U0001F310 |#18|"
   - "cool [white] \U0001F310 |#19|"
   - "cool [white] \U0001F1FA\U0001F1F8 |#20|"
-  - "cool [white] \U0001F1F8\U0001F1EC |#21|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#21|"
   - "cool [white] \U0001F1FA\U0001F1F8 |#22|"
-  - "cool [white] \U0001F310 |#23|"
-  - "cool [white] \U0001F1FA\U0001F1F8 |#24|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#23|"
+  - "cool [white] \U0001F310 |#24|"
+  - "cool [white] \U0001F310 |#25|"
+  - "cool [white] \U0001F310 |#26|"
+  - "cool [white] \U0001F310 |#27|"
+  - "cool [white] \U0001F310 |#28|"
+  - "cool [white] \U0001F310 |#29|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#30|"
+  - "cool [white] \U0001F1F8\U0001F1EC |#31|"
+  - "cool [white] \U0001F310 |#32|"
+  - "cool [white] \U0001F310 |#33|"
+  - "cool [white] \U0001F310 |#34|"
+  - "cool [white] \U0001F310 |#35|"
+  - "cool [white] \U0001F310 |#36|"
+  - "cool [white] \U0001F310 |#37|"
+  - "cool [white] \U0001F310 |#38|"
+  - "cool [white] \U0001F310 |#39|"
+  - "cool [white] \U0001F310 |#40|"
+  - "cool [white] \U0001F310 |#41|"
+  - "cool [white] \U0001F310 |#42|"
+  - "cool [white] \U0001F310 |#43|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#44|"
+  - "cool [white] \U0001F310 |#45|"
+  - "cool [white] \U0001F310 |#46|"
+  - "cool [white] \U0001F310 |#47|"
+  - "cool [white] \U0001F310 |#48|"
+  - "cool [white] \U0001F310 |#49|"
+  - "cool [white] \U0001F310 |#50|"
+  - "cool [white] \U0001F310 |#51|"
+  - "cool [white] \U0001F310 |#52|"
+  - "cool [white] \U0001F310 |#53|"
+  - "cool [white] \U0001F310 |#54|"
+  - "cool [white] \U0001F310 |#55|"
+  - "cool [white] \U0001F310 |#56|"
+  - "cool [white] \U0001F310 |#57|"
+  - "cool [white] \U0001F310 |#58|"
 - name: Авто
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -374,25 +904,59 @@ proxy-groups:
   - "cool [white] \U0001F310 |#3|"
   - "cool [white] \U0001F310 |#4|"
   - "cool [white] \U0001F310 |#5|"
-  - "cool [white] \U0001F1F8\U0001F1EC |#6|"
+  - "cool [white] \U0001F310 |#6|"
   - "cool [white] \U0001F310 |#7|"
   - "cool [white] \U0001F310 |#8|"
   - "cool [white] \U0001F310 |#9|"
-  - "cool [white] \U0001F1FA\U0001F1F8 |#10|"
-  - "cool [white] \U0001F1FA\U0001F1F8 |#11|"
+  - "cool [white] \U0001F310 |#10|"
+  - "cool [white] \U0001F310 |#11|"
   - "cool [white] \U0001F310 |#12|"
   - "cool [white] \U0001F310 |#13|"
-  - "cool [white] \U0001F310 |#14|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#14|"
   - "cool [white] \U0001F310 |#15|"
   - "cool [white] \U0001F310 |#16|"
   - "cool [white] \U0001F310 |#17|"
-  - "cool [white] \U0001F1FA\U0001F1F8 |#18|"
+  - "cool [white] \U0001F310 |#18|"
   - "cool [white] \U0001F310 |#19|"
   - "cool [white] \U0001F1FA\U0001F1F8 |#20|"
-  - "cool [white] \U0001F1F8\U0001F1EC |#21|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#21|"
   - "cool [white] \U0001F1FA\U0001F1F8 |#22|"
-  - "cool [white] \U0001F310 |#23|"
-  - "cool [white] \U0001F1FA\U0001F1F8 |#24|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#23|"
+  - "cool [white] \U0001F310 |#24|"
+  - "cool [white] \U0001F310 |#25|"
+  - "cool [white] \U0001F310 |#26|"
+  - "cool [white] \U0001F310 |#27|"
+  - "cool [white] \U0001F310 |#28|"
+  - "cool [white] \U0001F310 |#29|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#30|"
+  - "cool [white] \U0001F1F8\U0001F1EC |#31|"
+  - "cool [white] \U0001F310 |#32|"
+  - "cool [white] \U0001F310 |#33|"
+  - "cool [white] \U0001F310 |#34|"
+  - "cool [white] \U0001F310 |#35|"
+  - "cool [white] \U0001F310 |#36|"
+  - "cool [white] \U0001F310 |#37|"
+  - "cool [white] \U0001F310 |#38|"
+  - "cool [white] \U0001F310 |#39|"
+  - "cool [white] \U0001F310 |#40|"
+  - "cool [white] \U0001F310 |#41|"
+  - "cool [white] \U0001F310 |#42|"
+  - "cool [white] \U0001F310 |#43|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#44|"
+  - "cool [white] \U0001F310 |#45|"
+  - "cool [white] \U0001F310 |#46|"
+  - "cool [white] \U0001F310 |#47|"
+  - "cool [white] \U0001F310 |#48|"
+  - "cool [white] \U0001F310 |#49|"
+  - "cool [white] \U0001F310 |#50|"
+  - "cool [white] \U0001F310 |#51|"
+  - "cool [white] \U0001F310 |#52|"
+  - "cool [white] \U0001F310 |#53|"
+  - "cool [white] \U0001F310 |#54|"
+  - "cool [white] \U0001F310 |#55|"
+  - "cool [white] \U0001F310 |#56|"
+  - "cool [white] \U0001F310 |#57|"
+  - "cool [white] \U0001F310 |#58|"
 - name: Авто (без RU)
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -404,33 +968,66 @@ proxy-groups:
   - "cool [white] \U0001F310 |#3|"
   - "cool [white] \U0001F310 |#4|"
   - "cool [white] \U0001F310 |#5|"
-  - "cool [white] \U0001F1F8\U0001F1EC |#6|"
+  - "cool [white] \U0001F310 |#6|"
   - "cool [white] \U0001F310 |#7|"
   - "cool [white] \U0001F310 |#8|"
   - "cool [white] \U0001F310 |#9|"
-  - "cool [white] \U0001F1FA\U0001F1F8 |#10|"
-  - "cool [white] \U0001F1FA\U0001F1F8 |#11|"
+  - "cool [white] \U0001F310 |#10|"
+  - "cool [white] \U0001F310 |#11|"
   - "cool [white] \U0001F310 |#12|"
   - "cool [white] \U0001F310 |#13|"
-  - "cool [white] \U0001F310 |#14|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#14|"
   - "cool [white] \U0001F310 |#15|"
   - "cool [white] \U0001F310 |#16|"
   - "cool [white] \U0001F310 |#17|"
-  - "cool [white] \U0001F1FA\U0001F1F8 |#18|"
+  - "cool [white] \U0001F310 |#18|"
   - "cool [white] \U0001F310 |#19|"
   - "cool [white] \U0001F1FA\U0001F1F8 |#20|"
-  - "cool [white] \U0001F1F8\U0001F1EC |#21|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#21|"
   - "cool [white] \U0001F1FA\U0001F1F8 |#22|"
-  - "cool [white] \U0001F310 |#23|"
-  - "cool [white] \U0001F1FA\U0001F1F8 |#24|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#23|"
+  - "cool [white] \U0001F310 |#24|"
+  - "cool [white] \U0001F310 |#25|"
+  - "cool [white] \U0001F310 |#26|"
+  - "cool [white] \U0001F310 |#27|"
+  - "cool [white] \U0001F310 |#28|"
+  - "cool [white] \U0001F310 |#29|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#30|"
+  - "cool [white] \U0001F1F8\U0001F1EC |#31|"
+  - "cool [white] \U0001F310 |#32|"
+  - "cool [white] \U0001F310 |#33|"
+  - "cool [white] \U0001F310 |#34|"
+  - "cool [white] \U0001F310 |#35|"
+  - "cool [white] \U0001F310 |#36|"
+  - "cool [white] \U0001F310 |#37|"
+  - "cool [white] \U0001F310 |#38|"
+  - "cool [white] \U0001F310 |#39|"
+  - "cool [white] \U0001F310 |#40|"
+  - "cool [white] \U0001F310 |#41|"
+  - "cool [white] \U0001F310 |#42|"
+  - "cool [white] \U0001F310 |#43|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#44|"
+  - "cool [white] \U0001F310 |#45|"
+  - "cool [white] \U0001F310 |#46|"
+  - "cool [white] \U0001F310 |#47|"
+  - "cool [white] \U0001F310 |#48|"
+  - "cool [white] \U0001F310 |#49|"
+  - "cool [white] \U0001F310 |#50|"
+  - "cool [white] \U0001F310 |#51|"
+  - "cool [white] \U0001F310 |#52|"
+  - "cool [white] \U0001F310 |#53|"
+  - "cool [white] \U0001F310 |#54|"
+  - "cool [white] \U0001F310 |#55|"
+  - "cool [white] \U0001F310 |#56|"
+  - "cool [white] \U0001F310 |#57|"
+  - "cool [white] \U0001F310 |#58|"
 - name: "\U0001F1F8\U0001F1EC Singapore"
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - "cool [white] \U0001F1F8\U0001F1EC |#6|"
-  - "cool [white] \U0001F1F8\U0001F1EC |#21|"
+  - "cool [white] \U0001F1F8\U0001F1EC |#31|"
 - name: "\U0001F1FA\U0001F1F8 USA"
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -438,12 +1035,13 @@ proxy-groups:
   tolerance: 50
   proxies:
   - "cool [white] \U0001F1FA\U0001F1F8 |#1|"
-  - "cool [white] \U0001F1FA\U0001F1F8 |#10|"
-  - "cool [white] \U0001F1FA\U0001F1F8 |#11|"
-  - "cool [white] \U0001F1FA\U0001F1F8 |#18|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#14|"
   - "cool [white] \U0001F1FA\U0001F1F8 |#20|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#21|"
   - "cool [white] \U0001F1FA\U0001F1F8 |#22|"
-  - "cool [white] \U0001F1FA\U0001F1F8 |#24|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#23|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#30|"
+  - "cool [white] \U0001F1FA\U0001F1F8 |#44|"
 - name: "\U0001F310 Unknown"
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -454,16 +1052,50 @@ proxy-groups:
   - "cool [white] \U0001F310 |#3|"
   - "cool [white] \U0001F310 |#4|"
   - "cool [white] \U0001F310 |#5|"
+  - "cool [white] \U0001F310 |#6|"
   - "cool [white] \U0001F310 |#7|"
   - "cool [white] \U0001F310 |#8|"
   - "cool [white] \U0001F310 |#9|"
+  - "cool [white] \U0001F310 |#10|"
+  - "cool [white] \U0001F310 |#11|"
   - "cool [white] \U0001F310 |#12|"
   - "cool [white] \U0001F310 |#13|"
-  - "cool [white] \U0001F310 |#14|"
   - "cool [white] \U0001F310 |#15|"
   - "cool [white] \U0001F310 |#16|"
   - "cool [white] \U0001F310 |#17|"
+  - "cool [white] \U0001F310 |#18|"
   - "cool [white] \U0001F310 |#19|"
-  - "cool [white] \U0001F310 |#23|"
+  - "cool [white] \U0001F310 |#24|"
+  - "cool [white] \U0001F310 |#25|"
+  - "cool [white] \U0001F310 |#26|"
+  - "cool [white] \U0001F310 |#27|"
+  - "cool [white] \U0001F310 |#28|"
+  - "cool [white] \U0001F310 |#29|"
+  - "cool [white] \U0001F310 |#32|"
+  - "cool [white] \U0001F310 |#33|"
+  - "cool [white] \U0001F310 |#34|"
+  - "cool [white] \U0001F310 |#35|"
+  - "cool [white] \U0001F310 |#36|"
+  - "cool [white] \U0001F310 |#37|"
+  - "cool [white] \U0001F310 |#38|"
+  - "cool [white] \U0001F310 |#39|"
+  - "cool [white] \U0001F310 |#40|"
+  - "cool [white] \U0001F310 |#41|"
+  - "cool [white] \U0001F310 |#42|"
+  - "cool [white] \U0001F310 |#43|"
+  - "cool [white] \U0001F310 |#45|"
+  - "cool [white] \U0001F310 |#46|"
+  - "cool [white] \U0001F310 |#47|"
+  - "cool [white] \U0001F310 |#48|"
+  - "cool [white] \U0001F310 |#49|"
+  - "cool [white] \U0001F310 |#50|"
+  - "cool [white] \U0001F310 |#51|"
+  - "cool [white] \U0001F310 |#52|"
+  - "cool [white] \U0001F310 |#53|"
+  - "cool [white] \U0001F310 |#54|"
+  - "cool [white] \U0001F310 |#55|"
+  - "cool [white] \U0001F310 |#56|"
+  - "cool [white] \U0001F310 |#57|"
+  - "cool [white] \U0001F310 |#58|"
 rules:
 - MATCH,Обычный
