@@ -81,6 +81,12 @@ TMP_DIR = os.path.join(tempfile.gettempdir(), "singbox_tmp")
 API_BASE_PORT = 19090
 SOCKS_BASE_PORT = 20000
 TEST_URL = "https://api.ipify.org?format=json"
+TEST_URLS = [
+    "https://www.gstatic.com/generate_204",
+    "https://cp.cloudflare.com/generate_204",
+    "https://api.ipify.org?format=json",
+]
+MAX_DELAY_MS = 3000          # медленнее — считаем нерабочим
 PING_TIMEOUT = 5
 DELAY_TIMEOUT_MS = 6000
 API_START_TIMEOUT = 15.0
@@ -711,11 +717,11 @@ async def _wait_api_async(session, port, timeout, proc):
     return False
 
 
-async def _delay_one_async(session, api_port, tag):
+async def _delay_one_async(session, api_port, tag, test_url=None):
     try:
         url = f"http://127.0.0.1:{api_port}/proxies/{tag}/delay"
         timeout = aiohttp.ClientTimeout(total=DELAY_TIMEOUT_MS / 1000.0 + 2)
-        async with session.get(url, params={"url": TEST_URL, "timeout": DELAY_TIMEOUT_MS},
+        async with session.get(url, params={"url": test_url or TEST_URL, "timeout": DELAY_TIMEOUT_MS},
                                timeout=timeout) as r:
             if r.status == 200:
                 data = await r.json()
@@ -727,7 +733,15 @@ async def _delay_one_async(session, api_port, tag):
         return tag, None
 
 
-async def _run_batch_async(batch_cfgs, worker_id, session):
+async def _test_any(session, api_port, tag, urls):
+    for u in urls:
+        _, d = await _delay_one_async(session, api_port, tag, u)
+        if d is not None:
+            return tag, d
+    return tag, None
+
+
+async def _run_batch_async(batch_cfgs, worker_id, session, attempt=0):
     api_port = _next_api_port(worker_id)
     socks_port = _next_socks_port(worker_id)
     os.makedirs(TMP_DIR, exist_ok=True)
@@ -782,14 +796,19 @@ async def _run_batch_async(batch_cfgs, worker_id, session):
             except Exception:
                 pass
             proc = None
+            if len(batch_cfgs) == 1:
+                if attempt == 0:
+                    return await _run_batch_async(batch_cfgs, worker_id, session, attempt=1)
+                return []
             return await _split_retry(batch_cfgs, worker_id, session)
-        results1 = await asyncio.gather(*[_delay_one_async(session, api_port, t) for t in tag_to_cfg])
-        first_pass = {t: d for t, d in results1 if d is not None and t in tag_to_cfg}
+        results1 = await asyncio.gather(*[_test_any(session, api_port, t, TEST_URLS) for t in tag_to_cfg])
+        first_pass = {t: d for t, d in results1 if d is not None and d <= MAX_DELAY_MS}
         if not first_pass:
             return []
         await asyncio.sleep(RETRY_PAUSE_SEC)
-        results2 = await asyncio.gather(*[_delay_one_async(session, api_port, t) for t in first_pass.keys()])
-        return [(tag_to_cfg[t], d) for t, d in results2 if d is not None and t in first_pass]
+        rev = list(reversed(TEST_URLS))
+        results2 = await asyncio.gather(*[_test_any(session, api_port, t, rev) for t in first_pass])
+        return [(tag_to_cfg[t], d) for t, d in results2 if d is not None and d <= MAX_DELAY_MS]
     except Exception as e:
         _note_err(SB_RUN_ERRORS, type(e).__name__)
         return []
