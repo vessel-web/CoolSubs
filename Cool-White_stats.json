@@ -1,5 +1,5 @@
 {
-  "total": 29,
+  "total": 33,
   "countries": 2,
   "top": [
     {
@@ -8,8 +8,8 @@
     },
     {
       "country": "USA",
-      "count": 2
+      "count": 6
     }
   ],
-  "updated": 1796976423
+  "updated": 1797027173
 }
