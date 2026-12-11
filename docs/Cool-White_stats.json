@@ -1,15 +1,15 @@
 {
-  "total": 44,
+  "total": 29,
   "countries": 2,
   "top": [
     {
       "country": "Unknown",
-      "count": 39
+      "count": 27
     },
     {
       "country": "USA",
-      "count": 5
+      "count": 2
     }
   ],
-  "updated": 1796940742
+  "updated": 1796976423
 }
